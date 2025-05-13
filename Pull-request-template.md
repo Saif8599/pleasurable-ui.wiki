@@ -1,6 +1,6 @@
 # pull request description
 
-Ik wil graag voorstellen dat we voortaan een vaste pull request template gaan gebruiken voor onze samenwerking. Een Pull Request is niet alleen een technische stap om code samen te voegen, maar vooral een communicatiemiddel: het vertelt de reviewer wat er is veranderd, waarom die verandering nodig is en hoe die getest kan worden.
+> Ik wil graag voorstellen dat we voortaan een vaste pull request template gaan gebruiken voor onze samenwerking. Een Pull Request is niet alleen een technische stap om code samen te voegen, maar vooral een communicatiemiddel: het vertelt de reviewer wat er is veranderd, waarom die verandering nodig is en hoe die getest kan worden.
 
 ### Wat is een pull request?
 Een Pull Request (PR) is het verzoek om jouw code in de hoofdbranch(main) toe te voegen. Maar de echte waarde zit ‘m in de beschrijving: hier leg je uit wat je hebt aangepast, welke context daarachter zit en waar de reviewer op moet letten.
@@ -10,7 +10,7 @@ Je ziet als reviewer in één keer wat er is gedaan en waarom, zonder eerst door
 
 ## Template:
 
-Ik stel voor om de volgende structuur te volgen in onze PR beschrijvingen:
+`Ik stel voor om de volgende structuur te volgen in onze PR beschrijvingen:`
 
 - Korte omschrijving van wat en waarom in één zin
 
