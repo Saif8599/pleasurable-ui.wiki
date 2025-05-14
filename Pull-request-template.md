@@ -24,6 +24,14 @@ Je ziet als reviewer in één keer wat er is gedaan en waarom, zonder eerst door
 
 - screenshots/live demo
 
+### Hoe is dit getest?
+- User test
+- Accessibility test
+- Performance test
+- Responsive Design test
+- Device test
+- Browser test
+
 ### Gerelateerde issues
 - Closes: #1
 - Gerelateerd aan: #2
