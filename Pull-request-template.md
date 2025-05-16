@@ -10,8 +10,6 @@ Je ziet als reviewer in één keer wat er is gedaan en waarom, zonder eerst door
 
 ## Template:
 
-`Ik stel voor om de volgende structuur te volgen in onze PR beschrijvingen:`
-
 - Korte omschrijving van wat en waarom in één zin
 
 ### Wat is er veranderd?
